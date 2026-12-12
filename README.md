@@ -41,4 +41,4 @@ brunch l681
 ```
 
 Related device, common and kernel trees are listed in the
-[ReMeizu source index](https://github.com/nomorecoolnicknames/remeizu/blob/main/SOURCE_INDEX.md).
+[ReMeizu source index](https://github.com/ReMeizu).

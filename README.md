@@ -25,10 +25,11 @@ Device tree for the Meizu M3 Note (L681 board revision) for LineageOS 20.0.
 
 ## Building
 
-Sync the LineageOS 20.0 source tree and place this tree at `device/meizu/l681`.
-Add the local manifest from
-[android_local_manifests_meizu](https://github.com/nomorecoolnicknames/android_local_manifests_meizu)
-(branch `lineage-20.0`) to `.repo/local_manifests/` and sync again.
+This is a standalone device tree. There is no complete public LineageOS 20
+manifest for `l681`. In a LineageOS 20.0 checkout, place this branch at
+`device/meizu/l681` and supply the matching dependencies below.
+The [public manifests](https://github.com/ReMeizu/android_local_manifests_meizu)
+cover other product configurations.
 
 Required inputs:
 
@@ -44,4 +45,4 @@ brunch l681
 ```
 
 Related device, common and kernel trees are listed in the
-[ReMeizu source index](https://github.com/nomorecoolnicknames/remeizu/blob/main/SOURCE_INDEX.md).
+[ReMeizu source index](https://github.com/ReMeizu).
